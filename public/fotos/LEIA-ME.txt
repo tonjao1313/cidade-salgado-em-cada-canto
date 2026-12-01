@@ -1,0 +1,19 @@
+FOTOGRAFIAS AUTORAIS DA EQUIPE
+
+Coloque nesta pasta apenas fotografias que a equipe produziu e pode divulgar.
+Os arquivos desta pasta serão públicos quando o site for publicado.
+
+Use nomes simples, por exemplo: nome-do-local.jpg
+No arquivo src/data/conteudos.json, informe: fotos/nome-do-local.jpg
+Não inclua public/ no começo do caminho.
+
+Registre a descrição alternativa, o crédito da fotografia e a situação da
+autorização no campo image do registro. Mantenha image: null enquanto
+não houver uma fotografia própria.
+
+Não coloque aqui autorizações assinadas, documentos, contatos pessoais,
+imagens sem permissão ou arquivos privados. Confira também os metadados
+das fotografias antes de publicá-las.
+
+Os espaços reservados do site não representam fotografias reais nem
+comprovam autoria. Consulte docs/CONTEUDO-AUTORAL.md para o roteiro completo.

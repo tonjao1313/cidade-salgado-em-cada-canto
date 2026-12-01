@@ -1,0 +1,235 @@
+[
+  {
+    "id": "historia-de-salgado",
+    "title": "História de Salgado",
+    "category": "historia",
+    "summary": "Das origens às águas termais: os acontecimentos e as tradições que marcam a história de Salgado.",
+    "body": [
+      "Salgado, está localizado na região Centro-Sul de Sergipe, teve início no século XIX, quando suas terras ainda pertenciam a Boquim. Inicialmente conhecido como Pau-Ferro, o povoado surgiu nas proximidades do Rio Piauitinga, servindo como ponto de descanso para viajantes. A descoberta de uma fonte natural de água com sabor levemente salgado, devido à presença de sais minerais, deu origem ao nome Salgadinho, posteriormente alterado para Salgado.",
+      "Um importante marco para o desenvolvimento da localidade foi a inauguração da estação ferroviária, em 10 de julho de 1913. A chegada da ferrovia impulsionou o comércio, o transporte de produtos agrícolas e a circulação de visitantes, contribuindo diretamente para o crescimento do povoado. Em 4 de outubro de 1927, Salgado conquistou sua emancipação política, desmembrando-se de Boquim, e, em 27 de março de 1938, foi elevado à categoria de cidade.",
+      "As águas termais desempenharam um papel fundamental na construção da identidade do município. Na década de 1950, Salgado destacou-se como estância hidromineral de Sergipe. Em 1978, a inauguração do complexo do Balneário fortaleceu o turismo, atraindo visitantes de diferentes regiões do país. Revitalizado em 2010, o espaço tornou-se um dos principais símbolos históricos e turísticos da cidade. Em 2024, o município recebeu oficialmente o título de **Cidade das Águas**.",
+      "Além de suas riquezas naturais, Salgado construiu sua história por meio da agricultura, da citricultura, da pecuária e do comércio. Sua identidade cultural permanece viva na religiosidade, na tradicional festa do padroeiro Senhor do Bonfim, nos festejos juninos, no reisado, no samba de coco e nas demais manifestações populares preservadas por gerações.",
+      "Caminhando para seu centenário de emancipação política, em 2027, Salgado carrega consigo um patrimônio histórico, cultural e natural que representa a força e a memória de seu povo. Mais do que a Cidade das Águas, Salgado é uma terra de tradições, encontros e histórias que merecem ser conhecidas, valorizadas e preservadas em cada canto."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/salgado56.jpg",
+      "alt": "Imagem antiga da estação ferroviária de Salgado, com pessoas na plataforma e trilhos em primeiro plano.",
+      "author": "A estação em 1955. Foto da Enciclopédia dos Municípios Brasileiros, IBGE, 1958",
+      "authorization": "Pela Lei de Direitos Autorais Lei nº 9.610/1998 a foto se encontra em domínio público, uma vez que a mesma completa 70 anos de divulgação.",
+      "fit": "contain",
+      "historical": true
+    },
+    "author": "Texto fornecido para o projeto",
+    "sources": [],
+    "location": {
+      "label": "Município de Salgado, Sergipe",
+      "coordinates": null,
+      "verified": false,
+      "public": true
+    },
+    "visitInfo": "Este registro apresenta um panorama histórico do município. As informações de visitação estão nas páginas de cada local."
+  },
+  {
+    "id": "estacao-ferroviaria",
+    "title": "Estação ferroviária",
+    "category": "historia",
+    "summary": "A estação ferroviária e sua relação com a formação de Salgado.",
+    "body": [
+      "Acima está a estação Ferroviária de Salgado, o mais velho dos pontos Turísticos do Município, a Estação Ferroviária foi criada por volta de 1911, 16 anos antes da emancipação de Salgado que fazia parte do município de Boquim, era uma Estação muito movimentada principalmente pelos habitantes de Estância, uma vez que eles achavam que era um dos pontos mais adequados para passar a noite e seguir viagem rumo a outras grandes cidades, já que a linha férrea ligava a vários municípios tanto de Sergipe como alguns do Estado da Bahia.",
+      " "
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/estacao-ferroviaria.jpeg",
+      "alt": "Estação Ferroviária de Salgado",
+      "author": "Jader Santana",
+      "authorization": "Essa Foto foi tirada por um dos alunos do Projeto"
+    },
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Localização a confirmar pela equipe",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/D3KLiWCZ1YpRBjxg9",
+      "mapsLabel": "Ver Estação Ferroviária no mapa"
+    },
+    "visitInfo": null
+  },
+  {
+    "id": "aguas-e-lazer",
+    "title": "Paraíso das Águas",
+    "category": "turismo",
+    "summary": "Lazer e natureza no Paraíso das Águas.",
+    "body": [
+      "A mais nova atração turística da cidade: O Paraíso das Águas",
+      "Inaugurada recentemente, o Paraíso das Águas é uma atração turística privada que semelhante ao Ecoparque Timbó, mescla o lazer com a natureza, ideal pra passar o dia com a família."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/paraiso-das-aguas-1.jpg",
+      "alt": "Vista do lago e da área de lazer do Paraíso das Águas.",
+      "author": "Jader Santana",
+      "authorization": "Essa Foto foi tirada por um dos alunos do Projeto",
+      "fit": "contain"
+    },
+    "gallery": [
+      {
+        "src": "fotos/paraiso-das-aguas-2.jpg",
+        "alt": "Outro ângulo do lago e dos espaços ao redor no Paraíso das Águas.",
+        "author": "Jader Santana",
+        "authorization": "Essa Foto foi tirada por um dos alunos do Projeto",
+        "fit": "contain"
+      }
+    ],
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Localização a confirmar pela equipe",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/gDFWvya98ackNo7R6",
+      "mapsLabel": "Ver Paraíso das Águas no mapa"
+    },
+    "visitInfo": "Endereço, horários e condições de acesso ainda serão confirmados pela equipe."
+  },
+  {
+    "id": "ecoparque-timbo",
+    "title": "Ecoparque Timbó",
+    "category": "turismo",
+    "summary": "Piscinas, toboáguas e natureza no Ecoparque Timbó.",
+    "body": [
+      "Ecoparque Timbó: Um dos Parques Aquáticos mais conhecidos do Estado",
+      "Acredito que seja o principal ponto turístico da cidade, o Ecoparque Timbó oferece um leque de opções para lazer e aventura, contendo ao menos 16 piscinas, toboáguas e até mesmo cachoeiras naturais. Um dos mais antigos pontos turísticos privados da cidade, é um lugar que recebe diversos turistas até mesmo de outros Estados e que tem sua relevância para a valorização do nome da nossa cidade Sergipe afora."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/ecoparque-timbo-1.jpg",
+      "alt": "Piscina do Ecoparque Timbó com árvores, espreguiçadeiras e escorregador ao fundo.",
+      "author": "Equipe do projeto — crédito a confirmar",
+      "authorization": "Fotografia fornecida pela equipe; confirmar as permissões de divulgação.",
+      "fit": "contain"
+    },
+    "gallery": [
+      {
+        "src": "fotos/ecoparque-timbo-2.jpg",
+        "alt": "Piscina com queda d’água e vegetação ao redor no Ecoparque Timbó.",
+        "author": "Equipe do projeto — crédito a confirmar",
+        "authorization": "Fotografia fornecida pela equipe; confirmar as permissões de divulgação.",
+        "fit": "contain"
+      }
+    ],
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Localização a confirmar pela equipe",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/QkpsrRdwrqAnq6N8A",
+      "mapsLabel": "Ver Ecoparque Timbó no mapa"
+    },
+    "visitInfo": "Endereço, horários e condições de acesso ainda serão confirmados pela equipe."
+  },
+  {
+    "id": "memorias-da-comunidade",
+    "title": "Memórias da comunidade",
+    "category": "memoria-local",
+    "summary": "Antonio Fontes relembra a quadra do Balneário e o novo Ginásio Municipal, espaços ligados à sua vivência no esporte em Salgado.",
+    "body": [
+      "A presença do esporte na vida de todo salgadense é algo que realmente vem de berço, aqui sempre foi cheio de lugares para práticas esportivas, apesar de sucateados. Comigo não foi diferente, sempre tive um contato mais que próximo com o esporte, infelizmente vivi minha infância inteira com um ginásio ao meu lado que estava desativado e totalmente demolido para uma reforma que durou 11 anos. Isso não foi um empecilho, a minha infância se baseou em uma pequena quadra que faz parte das instalações de um dos pontos mais famosos da cidade que é o Balneário Público de Salgado - um ponto que gostaria bastante de abordar no tópico turístico, mas infelizmente hoje se encontra em estado de abandono e não tínhamos permissão para registrar o momento atual da estrutura dele - ali se baseou a infância de toda criança que tinha um sonho de ser um atleta, seja de futebol, seja de voleibol, basquete, enfim.",
+      "Hoje, em 2026 temos uma nova estrutura para os próximos anos, finalmente a reforma do Ginásio Municipal, um lugar que não só trouxe um conforto pra práticas desportivas como também uma valorização pra cidade, já que  Salgado agora consegue sediar do eventos esportivos interestaduais, atraindo o público de outros munícipios.",
+      "Existem vários outros relatos, várias outros lugares que queria abordar, mas por questões autorais, tivemos essas limitações de informações que acredito que já seja o suficiente."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/quadra-da-piscina.jpeg",
+      "alt": "Pessoas praticando esporte na quadra ao ar livre do Balneário Público de Salgado, cercada por árvores.",
+      "author": "Antonio Fontes",
+      "authorization": "Fotografia autoral de Antonio Fontes, fornecida para o projeto.",
+      "fit": "contain",
+      "afterParagraph": 1,
+      "sectionTitle": "A quadra da minha infância",
+      "caption": "Quadra do Balneário Público de Salgado"
+    },
+    "author": "Antonio Fontes",
+    "sources": [],
+    "location": {
+      "label": "Localização não divulgada",
+      "coordinates": null,
+      "verified": false,
+      "public": false
+    },
+    "visitInfo": null,
+    "gallery": [
+      {
+        "src": "fotos/ginasio-municipal.jpeg",
+        "alt": "Partida na quadra coberta do Ginásio Municipal de Salgado, vista das arquibancadas.",
+        "author": "Antonio Fontes",
+        "authorization": "Fotografia autoral de Antonio Fontes, fornecida para o projeto.",
+        "fit": "contain",
+        "afterParagraph": 2,
+        "sectionTitle": "O Ginásio Municipal em 2026",
+        "caption": "Ginásio Municipal de Salgado"
+      }
+    ]
+  },
+  {
+    "id": "praca-e-cotidiano",
+    "title": "Praça da Caixa D’Água",
+    "category": "historia",
+    "summary": "Um espaço de convivência no Bairro Estação, em Salgado.",
+    "body": [
+      "A Praça da Caixa D’Água é um espaço de convivência no Bairro Estação, em Salgado."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/praca-caixad-agua.jpeg",
+      "alt": "Praça da Caixa D'Agua, praça principal do Bairro Estação",
+      "author": "Jader Santana",
+      "authorization": "Essa Foto foi tirada por um dos alunos do Projeto!"
+    },
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Bairro Estação, Salgado/SE",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/dtsFTxLuZDny9tU66",
+      "mapsLabel": "Ver Praça da Caixa D’Água no mapa"
+    },
+    "visitInfo": "As condições de acesso e visitação deste espaço ainda serão confirmadas pela equipe."
+  },
+  {
+    "id": "igreja-matriz",
+    "title": "Igreja Matriz",
+    "category": "historia",
+    "summary": "Um espaço religioso na região central de Salgado.",
+    "body": [
+      "A Igreja Matriz fica na região central de Salgado e é um espaço dedicado à prática religiosa."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/igreja-matriz.jpeg",
+      "alt": "Igreja Matriz da Praça principal do Centro de Salgado",
+      "author": "Jader Santana",
+      "authorization": "Essa Foto foi tirada por um dos alunos do Projeto!",
+      "fit": "contain"
+    },
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Centro, Salgado/SE",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/LN7kwfUyQtAVd9WM8",
+      "mapsLabel": "Ver Igreja Matriz no mapa"
+    },
+    "visitInfo": "As condições de acesso e visitação deste local ainda serão confirmadas pela equipe."
+  }
+]
