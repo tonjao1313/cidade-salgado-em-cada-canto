@@ -120,10 +120,10 @@ function mapSection(full = false): string {
 }
 
 function home(): string {
-  return `<section class="hero container"><div class="hero-copy"><span class="eyebrow hero-eyebrow"><span></span>Salgado, Sergipe</span><h1>Uma cidade.<br>Muitas <em>histórias.</em></h1><p>Um convite para descobrir os lugares, os saberes e as memórias que dão sentido a cada canto de Salgado.</p><div class="hero-actions"><a class="button button-primary" href="#/explorar">Explore os cantos</a><a class="text-link" href="#/quem-somos">Conheça o projeto</a></div><div class="hero-footnote"><span class="mini-wave" aria-hidden="true">≈</span> Nossa história, nossas raízes, nossa identidade.</div></div><a class="hero-flag" href="${escape(cityMapsUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Ver Salgado, Sergipe, no Google Maps (abre em nova aba)"><img src="${import.meta.env.BASE_URL}bandeira-salgado.png" width="1448" height="1086" alt="Bandeira do município de Salgado, Sergipe" /><span class="hero-flag-caption"><span class="hero-flag-title">${icon('pin')} Ver Salgado no Google Maps</span><span class="hero-flag-hint">Abre em nova aba</span></span></a></section>
-    ${catalog()}
+  return `<div class="home-hero-band"><section class="hero container"><div class="hero-copy"><span class="eyebrow hero-eyebrow"><span></span>Salgado, Sergipe</span><h1>Uma cidade.<br>Muitas <em>histórias.</em></h1><p>Um convite para descobrir os lugares, os saberes e as memórias que dão sentido a cada canto de Salgado.</p><div class="hero-actions"><a class="button button-primary" href="#/explorar">Explore os cantos</a><a class="text-link" href="#/quem-somos">Conheça o projeto</a></div><div class="hero-footnote"><span class="mini-wave" aria-hidden="true">≈</span> Nossa história, nossas raízes, nossa identidade.</div></div><a class="hero-flag" href="${escape(cityMapsUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Ver Salgado, Sergipe, no Google Maps (abre em nova aba)"><img src="${import.meta.env.BASE_URL}bandeira-salgado.png" width="1448" height="1086" alt="Bandeira do município de Salgado, Sergipe" /><span class="hero-flag-caption"><span class="hero-flag-title">${icon('pin')} Ver Salgado no Google Maps</span><span class="hero-flag-hint">Abre em nova aba</span></span></a></section></div>
+    <div class="home-catalog-band">${catalog()}</div>
     <section class="memory-section"><div class="container memory-inner"><div class="memory-symbol" aria-hidden="true">${icon('memoria-local')}</div><div><span class="eyebrow">Memória que se constrói junto</span><h2>Os lugares contam.<br>As pessoas dão voz.</h2><p>Entre lugares, paisagens e tradições, a memória de Salgado ganha forma. Conheça os registros que conectam a história da cidade ao cotidiano de sua gente.</p><a class="button button-light" href="#/memoria-local">Explore a Memória Local</a></div><div class="memory-aside"><span>Da pesquisa<br>ao registro autoral.</span><p>Observar. Escutar.<br>Registrar. Preservar.</p></div></div></section>
-    ${mapSection()}`;
+    <div class="home-map-band">${mapSection()}</div>`;
 }
 
 function pageHeader(eyebrow: string, title: string, description: string): string {
@@ -170,7 +170,9 @@ function gallery(item: Content): string {
 
 function credits(item: Content): string {
   const textCredit = hasPublishedText(item.author) ? `<p>Texto: ${escape(item.author)}.</p>` : '';
-  const photoCredit = hasPublishedText(item.image?.author) ? `<p>${storyPhotos(item).length > 1 ? 'Fotografias' : 'Fotografia'}: ${escape(item.image.author)}.</p>` : '';
+  const photos = [item.image, ...(item.gallery ?? [])].filter((photo): photo is NonNullable<Content['image']> => photo !== null && photo.src.startsWith('fotos/') && !photo.src.includes('..') && !/[\\?#]/.test(photo.src));
+  const photoAuthors = [...new Set(photos.map((photo) => photo.author.trim()).filter(hasPublishedText))];
+  const photoCredit = photoAuthors.length ? `<p>${photos.length > 1 ? 'Fotografias' : 'Fotografia'}: ${photoAuthors.map(escape).join('; ')}.</p>` : '';
   const sources = item.sources.filter(hasPublishedText);
   if (!textCredit && !photoCredit && sources.length === 0) return '';
   return `<section class="content-credits" aria-label="Créditos e fontes"><h2>Créditos e fontes</h2>${textCredit}${photoCredit}${sources.length ? `<ul>${sources.map((source) => `<li>${escape(source)}</li>`).join('')}</ul>` : ''}</section>`;
