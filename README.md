@@ -19,6 +19,7 @@ O projeto foi desenvolvido com **HTML5, CSS3, TypeScript e Vite**, sem React, ca
 ## Recursos da versão de apresentação
 
 - Página inicial com a identidade visual do projeto e a bandeira de Salgado.
+- Abertura panorâmica com fotografia autoral, ondas e destaques para os lugares do catálogo.
 - Catálogo com sete registros, filtros pelas três categorias e busca textual.
 - Páginas de detalhes com textos, fotografias, legendas e créditos informados.
 - Galeria opcional para outras fotografias do mesmo local.
