@@ -120,6 +120,41 @@
         "author": "Equipe do projeto — crédito a confirmar",
         "authorization": "Fotografia fornecida pela equipe; confirmar as permissões de divulgação.",
         "fit": "contain"
+      },
+      {
+        "src": "fotos/ecoparque-timbo-3.jpeg",
+        "alt": "Ponte com corrimão sobre o lago do Ecoparque Timbó, com árvores e céu refletidos na água.",
+        "author": "Jader Santana",
+        "authorization": "",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/ecoparque-timbo-4.jpg",
+        "alt": "Caminho pavimentado cercado por árvores no Ecoparque Timbó.",
+        "author": "Rosana Rocha",
+        "authorization": "",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/ecoparque-timbo-5.jpg",
+        "alt": "Pavão caminhando perto de palmeiras no Ecoparque Timbó, com veículos ao fundo.",
+        "author": "Rosana Rocha",
+        "authorization": "",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/ecoparque-timbo-6.jpg",
+        "alt": "Vista do lago do Ecoparque Timbó, com palmeiras, jardins e uma cerca branca na margem.",
+        "author": "Rosana Rocha",
+        "authorization": "",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/ecoparque-timbo-7.jpg",
+        "alt": "Piscinas e passarelas com corrimãos no Ecoparque Timbó, com playground, árvores e lago ao fundo.",
+        "author": "Rosana Rocha",
+        "authorization": "",
+        "fit": "contain"
       }
     ],
     "author": null,

@@ -24,6 +24,7 @@ O projeto foi desenvolvido com **HTML5, CSS3, TypeScript e Vite**, sem React, ca
 - Galeria opcional para outras fotografias do mesmo local.
 - Fotografias verticais e horizontais com enquadramento completo quando configuradas com `fit: "contain"`.
 - Página Quem Somos com identificação da equipe e do contexto acadêmico.
+- Página Fale conosco com os canais de e-mail e telefone de Antonio Fontes.
 - Página de privacidade coerente com a navegação estática e os links externos.
 - Links para consultar Salgado no Google Maps, abertos por ação do visitante.
 - Navegação responsiva, menu de celular e foco visível para teclado.
