@@ -32,7 +32,7 @@
   },
   {
     "id": "estacao-ferroviaria",
-    "title": "Estação ferroviária",
+    "title": "Estação Ferroviária",
     "category": "historia",
     "summary": "A estação ferroviária e sua relação com a formação de Salgado.",
     "body": [
@@ -56,7 +56,37 @@
       "mapsUrl": "https://maps.app.goo.gl/D3KLiWCZ1YpRBjxg9",
       "mapsLabel": "Ver Estação Ferroviária no mapa"
     },
-    "visitInfo": null
+    "visitInfo": null,
+    "gallery": [
+      {
+        "src": "fotos/estacao-ferroviaria2.jpeg",
+        "alt": "Foto do meu Tio Avô Zé Pedro (O Rapaz do Meio) quando era maquinista nos anos 60.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/estacao-ferroviaria3.jpeg",
+        "alt": "Corrida do fogo simbólico saindo da estação para a cidade de Itaporanga em 1958.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/estacao-ferroviaria-2006.jpeg",
+        "alt": "Estação Ferroviária já em estado de abandono em 2006.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/estacao-ferroviaria.jpeg",
+        "alt": "Estação já reformada, e conservada para preservação histórica e fortalecendo o comércio local, pois alguns setores servem de estabelecimento comercial.",
+        "author": "Jader Santana",
+        "authorization": "Essa Foto foi tirada por um dos alunos do Projeto",
+        "fit": "contain"
+      }
+    ]
   },
   {
     "id": "aguas-e-lazer",
@@ -241,18 +271,18 @@
   },
   {
     "id": "igreja-matriz",
-    "title": "Igreja Matriz",
+    "title": "Praça Matriz",
     "category": "historia",
-    "summary": "Um espaço religioso na região central de Salgado.",
+    "summary": "Praça Principal da Cidade",
     "body": [
-      "A Igreja Matriz fica na região central de Salgado e é um espaço dedicado à prática religiosa."
+      "Praça Principal da Cidade."
     ],
     "demo": false,
     "image": {
-      "src": "fotos/igreja-matriz.jpeg",
-      "alt": "Igreja Matriz da Praça principal do Centro de Salgado",
-      "author": "Jader Santana",
-      "authorization": "Essa Foto foi tirada por um dos alunos do Projeto!",
+      "src": "fotos/praca-matriz-atual.jpeg",
+      "alt": "Praça Matriz de Salgado atualmente.",
+      "author": "Ana Maria",
+      "authorization": "Fotografia de Ana Maria.",
       "fit": "contain"
     },
     "author": null,
@@ -262,9 +292,149 @@
       "coordinates": null,
       "verified": false,
       "public": true,
-      "mapsUrl": "https://maps.app.goo.gl/LN7kwfUyQtAVd9WM8",
-      "mapsLabel": "Ver Igreja Matriz no mapa"
+      "mapsUrl": "https://maps.app.goo.gl/CqBwokAvdubBfhWE9",
+      "mapsLabel": "Ver Praça Matriz no mapa"
     },
-    "visitInfo": "As condições de acesso e visitação deste local ainda serão confirmadas pela equipe."
+    "visitInfo": "As condições de acesso e visitação deste espaço ainda serão confirmadas pela equipe.",
+    "gallery": [
+      {
+        "src": "fotos/praca-matriz-anos80.jpeg",
+        "alt": "Praça Matriz de Salgado na década de 1980.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/praca-matriz-anos2000.jpeg",
+        "alt": "Praça Matriz de Salgado nos anos 2000.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/praca-matriz-atual.jpeg",
+        "alt": "Praça Matriz de Salgado atualmente.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/igreja-matriz-anos50.jpeg",
+        "alt": "Igreja Matriz de Salgado nos anos 1950.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/igreja-matriz.jpeg",
+        "alt": "Igreja Matriz de Salgado.",
+        "author": "Jader Santana",
+        "authorization": "Essa Foto foi tirada por um dos alunos do Projeto!",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "mercado-municipal",
+    "title": "Mercado Municipal",
+    "category": "historia",
+    "summary": "Um dos pontos principais do comércio salgadense.",
+    "body": [
+      "Mercado Municipal situado na Praça Getúlio Vargas é um dos pontos principais do comércio salgadense.",
+      "O Mercado Municipal é ativo desde os anos 50 e continua em funcionamento desde os dias de hoje principalmente nos dias de sábado, por conta da feira que lá mesmo acontece."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/praca-municipal-atual.png",
+      "alt": "Mercado Municipal de Salgado atualmente.",
+      "author": "Ana Maria",
+      "authorization": "Fotografia de Ana Maria.",
+      "fit": "contain"
+    },
+    "gallery": [
+      {
+        "src": "fotos/mercado-municipal-anos50.jpeg",
+        "alt": "Mercado Municipal de Salgado nos anos 50.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/praca-municipal-atual.png",
+        "alt": "Mercado Municipal de Salgado atualmente.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      }
+    ],
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Praça Getúlio Vargas, Salgado/SE",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/56DQ8qeiAJ9fbAEDA",
+      "mapsLabel": "Ver Mercado Municipal no mapa"
+    },
+    "visitInfo": null
+  },
+  {
+    "id": "hotel-balneario-de-salgado",
+    "title": "Hotel Balneário de Salgado",
+    "category": "historia",
+    "summary": "Memória de um antigo ponto de descanso e hospedagem de Salgado.",
+    "body": [
+      "Salgado até os anos 90 tinha um dos principais pontos de descanso do interior do Estado: o Hotel Balneário de Salgado. Era um hotel considerado de luxo e hospedou várias pessoas famosas, como o cantor Daniel e a antiga dupla Leandro e Leonardo. Por motivos financeiros, o hotel foi descontinuado e desativado, ficando em estado de abandono até os anos 2010, quando, na metade da década, foi reformado em prol da conservação e preservação do patrimônio histórico. Porém, hoje, em 2026, voltou a ficar em estado de abandono."
+    ],
+    "demo": false,
+    "image": {
+      "src": "fotos/hotel-antes3.jpeg",
+      "alt": "Hotel Balneário de Salgado na década de 80.",
+      "author": "Ana Maria",
+      "authorization": "Fotografia de Ana Maria.",
+      "fit": "contain"
+    },
+    "gallery": [
+      {
+        "src": "fotos/hotel-antes1.jpeg",
+        "alt": "Fotos do Hotel Balneário de Salgado na Década de 80.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/hotel-antes2.jpeg",
+        "alt": "Fotos do Hotel Balneário de Salgado na Década de 80.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/hotel-antes3.jpeg",
+        "alt": "Fotos do Hotel Balneário de Salgado na Década de 80.",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      },
+      {
+        "src": "fotos/hotel-atual.png",
+        "alt": "Como o hotel se encontra atualmente (as barracas que ficam em frente ao hotel são barracas de fogos de artifício que periodicamente se instalam no estacionamento do hotel por ser um dos lugares mais isolados do centro da cidade que não é privatizado).",
+        "author": "Ana Maria",
+        "authorization": "Fotografia de Ana Maria.",
+        "fit": "contain"
+      }
+    ],
+    "author": null,
+    "sources": [],
+    "location": {
+      "label": "Hotel Balneário de Salgado, Salgado/SE",
+      "coordinates": null,
+      "verified": false,
+      "public": true,
+      "mapsUrl": "https://maps.app.goo.gl/Wtv61ChN2NC2q1Ut6",
+      "mapsLabel": "Ver Hotel Balneário de Salgado no mapa"
+    },
+    "visitInfo": null
   }
 ]
